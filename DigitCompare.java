@@ -21,7 +21,8 @@ public class DigitCompare{
 		}
 
 		System.out.println("Large Digit: "+large);
-		System.out.println("Small Digit: "+small);
+		System.out.println("Small Digit: "+small
+);
 		
 	
 	}
